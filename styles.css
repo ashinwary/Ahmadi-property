@@ -102,8 +102,10 @@ a { color: inherit; }
 .site-footer { background: var(--ink); color: #cfd5d2; padding: 2rem 0; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
 .footer-inner p { margin: 0; }
-.yt { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; font-weight: 500; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.yt, .tt { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; font-weight: 500; }
 .yt:hover { color: #ff4e45; }
+.tt:hover { color: #25f4ee; }
 
 @media (max-width: 760px) {
   .two-col { grid-template-columns: 1fr; gap: 2rem; }

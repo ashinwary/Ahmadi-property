@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+@theme {
+  /* Only project colours exist. Tailwind's default palette is removed. */
+  --color-*: initial;
+  --color-navy: #101d2c;
+  --color-navy-raised: #1b2b3d;
+  --color-charcoal: #222831;
+  --color-ivory: #faf9f6;
+  --color-white: #ffffff;
+  --color-gold: #c5a46d;
+  --color-grey: #e9eaec;
+  --color-bronze: #7a5c28;
+  --color-slate: #56606d;
+  --color-outline: #7c8590;
+  --color-mist: #b9c0c8;
+  --color-error: #a3322b;
+  --color-success: #2f6b4f;
+
+  --font-serif: var(--font-heading), Georgia, serif;
+  --font-sans: var(--font-text), system-ui, sans-serif;
+
+  --text-*: initial;
+  --text-display: clamp(2.75rem, 1.7rem + 4.4vw, 5.5rem);
+  --text-display--line-height: 1;
+  --text-h1: clamp(2.25rem, 1.7rem + 2.4vw, 3.75rem);
+  --text-h1--line-height: 1.08;
+  --text-h2: clamp(1.875rem, 1.55rem + 1.4vw, 2.75rem);
+  --text-h2--line-height: 1.15;
+  --text-h3: clamp(1.5rem, 1.4rem + 0.4vw, 1.75rem);
+  --text-h3--line-height: 1.25;
+  --text-lead: clamp(1.1875rem, 1.12rem + 0.3vw, 1.375rem);
+  --text-lead--line-height: 1.5;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.6;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
+
+  --breakpoint-nav: 73rem; /* where the full menu fits on one line */
+
+  --radius-*: initial;
+  --radius-control: 2px;
+  --shadow-*: initial;
+  --shadow-float: 0 18px 50px -12px rgb(16 29 44 / 0.28);
+}
+
+@layer base {
+  html {
+    background: var(--color-ivory);
+    color: var(--color-charcoal);
+    scroll-padding-top: 7rem;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    color: var(--color-navy);
+    text-wrap: balance;
+  }
+  h1, h2, h3, h4, .font-serif {
+    letter-spacing: -0.012em;
+    word-spacing: -0.07em; /* this typeface sets wide word spaces */
+  }
+
+  p { text-wrap: pretty; }
+
+  :focus-visible {
+    outline: 3px solid var(--color-navy);
+    outline-offset: 3px;
+  }
+
+  /* Put on any navy area. Headings and focus rings switch to readable colours. */
+  .on-navy {
+    background: var(--color-navy);
+    color: var(--color-ivory);
+  }
+  .on-navy :is(h1, h2, h3, h4) { color: var(--color-ivory); }
+  .on-navy :focus-visible { outline-color: var(--color-gold); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: 85rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+  }
+
+  .text-link {
+    color: var(--color-bronze);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+  .text-link:hover { text-decoration-thickness: 2px; }
+  .on-navy .text-link { color: var(--color-gold); }
+
+  .menu-sheet {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    overflow-y: auto;
+    background: var(--color-ivory);
+    color: var(--color-charcoal);
+  }
+  html:has(.menu-sheet[open]) { overflow: hidden; }
+
+  /*
+   * From 1024px the photograph fills the hero. Navy sits only behind the text: solid to just past its widest line,
+   * then fading, so the rest of the house keeps its own colours. The shade follows the text, not the screen width,
+   * so it covers every line at any size. Below 1024px the photograph sits above the text, untinted.
+   */
+  @media (min-width: 64rem) {
+    .hero-text-shade { position: relative; width: fit-content; max-width: 100%; }
+    .hero-text-shade::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: -100vh -11rem -100vh -100vw;
+      background: linear-gradient(to right, rgb(16 29 44 / 0.86) calc(100% - 10rem), rgb(16 29 44 / 0.55) calc(100% - 5rem), rgb(16 29 44 / 0));
+    }
+  }
+  .hero-drawing {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0;
+    width: min(47%, 56rem);
+  }
+  @media (max-width: 79.99rem) {
+    .hero-drawing { width: min(100%, 34rem); }
+  }
+
+  /* Region map: engraved lines that follow the shore. */
+  .map-water { stroke-linejoin: round; fill: none; vector-effect: none; }
+  .map-figure {
+    /* The drawing fades out, so it has no frame. */
+    mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent),
+      linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+    mask-composite: intersect;
+  }
+  .map-label {
+    display: none; /* too small to read on phones, where the list does this job */
+    font-family: var(--font-sans);
+    font-size: calc(16px * var(--label-scale, 1));
+    font-weight: 500;
+    fill: var(--color-ivory);
+    text-anchor: middle;
+    pointer-events: none;
+  }
+  @media (min-width: 48rem) { .map-label { display: block; } }
+  .map-label-minor { font-size: calc(13px * var(--label-scale, 1)); font-weight: 400; }
+  .map-label[data-selected="true"] { fill: var(--color-navy); }
+  .map-area { fill: var(--color-navy-raised); stroke: var(--color-mist); stroke-width: 1; cursor: pointer; transition: fill 180ms; }
+  .map-area:hover { fill: #2a3d52; }
+  .map-area[data-selected="true"] { fill: var(--color-ivory); }
+
+  @media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+    .map-water g {
+      animation: shoreline 420ms ease-out both paused;
+      animation-delay: calc(var(--step) * 110ms);
+    }
+    [data-seen="true"] .map-water g { animation-play-state: running; }
+  }
+  @keyframes shoreline { from { opacity: 0; } }
+}
+
+/* Dashboard tables: quiet rules, readable rows, sentence-case headings. */
+@layer components {
+  .admin-table th {
+    padding: 0.75rem 1rem;
+    font-size: var(--text-small);
+    font-weight: 600;
+    color: var(--color-slate);
+    border-bottom: 1px solid var(--color-grey);
+    white-space: nowrap;
+  }
+  .admin-table td {
+    padding: 0.875rem 1rem;
+    border-bottom: 1px solid var(--color-grey);
+    vertical-align: top;
+  }
+  .admin-table tbody tr:last-child td { border-bottom: 0; }
+  .admin-table tbody tr:hover { background: var(--color-ivory); }
+}
+
+/* Policy pages: plain reading text. */
+@layer components {
+  .policy p, .policy li { max-width: 68ch; }
+  .policy ul { list-style: disc; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
+  .policy table { width: 100%; border-collapse: collapse; font-size: var(--text-small); }
+  .policy th { text-align: left; font-weight: 600; color: var(--color-navy); padding: 0.75rem 1rem 0.75rem 0; border-bottom: 1px solid var(--color-outline); vertical-align: bottom; }
+  .policy td { padding: 0.75rem 1rem 0.75rem 0; border-bottom: 1px solid var(--color-grey); vertical-align: top; }
+}
+
+/* Ahmadi AI invitation: a short fade, only for visitors who do not ask for reduced motion (motion-safe:). */
+@keyframes fade-in { from { opacity: 0; transform: translateY(0.25rem); } to { opacity: 1; transform: none; } }

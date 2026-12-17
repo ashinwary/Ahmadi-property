@@ -1,0 +1,109 @@
+{
+ "checked": "2026-12-09",
+ "areas": {
+  "durham-region": {
+   "censusDivision": "3518",
+   "population": 696992,
+   "homes": 243050,
+   "homeTypes": {
+    "detached": 160785,
+    "semi": 12915,
+    "row": 27300,
+    "duplex": 8945,
+    "lowRise": 15445,
+    "highRise": 17285
+   }
+  },
+  "toronto": {
+   "censusDivision": "3520",
+   "population": 2794356,
+   "homes": 1160890,
+   "homeTypes": {
+    "detached": 270490,
+    "semi": 71955,
+    "row": 62915,
+    "duplex": 47810,
+    "lowRise": 162245,
+    "highRise": 542625
+   }
+  },
+  "york-region": {
+   "censusDivision": "3519",
+   "population": 1173334,
+   "homes": 391035,
+   "homeTypes": {
+    "detached": 242140,
+    "semi": 23185,
+    "row": 49475,
+    "duplex": 15820,
+    "lowRise": 12225,
+    "highRise": 47690
+   }
+  },
+  "peel-region": {
+   "censusDivision": "3521",
+   "population": 1451022,
+   "homes": 450745,
+   "homeTypes": {
+    "detached": 205800,
+    "semi": 53255,
+    "row": 59330,
+    "duplex": 20185,
+    "lowRise": 26075,
+    "highRise": 85670
+   }
+  },
+  "halton-region": {
+   "censusDivision": "3524",
+   "population": 596637,
+   "homes": 208600,
+   "homeTypes": {
+    "detached": 118585,
+    "semi": 11060,
+    "row": 37335,
+    "duplex": 2490,
+    "lowRise": 14040,
+    "highRise": 24860
+   }
+  },
+  "niagara-region": {
+   "censusDivision": "3526",
+   "population": 477941,
+   "homes": 195915,
+   "homeTypes": {
+    "detached": 129970,
+    "semi": 10205,
+    "row": 15410,
+    "duplex": 6655,
+    "lowRise": 21725,
+    "highRise": 10775
+   }
+  },
+  "waterloo-region": {
+   "censusDivision": "3530",
+   "population": 587165,
+   "homes": 222425,
+   "homeTypes": {
+    "detached": 118890,
+    "semi": 13235,
+    "row": 25630,
+    "duplex": 6275,
+    "lowRise": 29150,
+    "highRise": 28680
+   }
+  },
+  "oxford-county": {
+   "censusDivision": "3532",
+   "population": 121781,
+   "homes": 47880,
+   "homeTypes": {
+    "detached": 34165,
+    "semi": 2405,
+    "row": 3190,
+    "duplex": 800,
+    "lowRise": 4710,
+    "highRise": 2260
+   }
+  }
+ }
+}

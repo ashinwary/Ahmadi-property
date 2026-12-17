@@ -1,0 +1,13 @@
+# Never uploaded to Vercel
+.env
+.env.*
+!.env.example
+.claude
+.git
+node_modules
+.next
+out
+test-results
+playwright-report
+*.tsbuildinfo
+.DS_Store

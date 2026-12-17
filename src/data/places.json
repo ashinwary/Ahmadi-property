@@ -1,0 +1,380 @@
+{
+ "regions": [
+  {
+   "slug": "durham-region",
+   "name": "Durham Region"
+  },
+  {
+   "slug": "toronto",
+   "name": "City of Toronto"
+  },
+  {
+   "slug": "york-region",
+   "name": "York Region"
+  },
+  {
+   "slug": "peel-region",
+   "name": "Peel Region"
+  },
+  {
+   "slug": "halton-region",
+   "name": "Halton Region"
+  },
+  {
+   "slug": "niagara-region",
+   "name": "Niagara Region"
+  },
+  {
+   "slug": "waterloo-region",
+   "name": "Waterloo Region"
+  },
+  {
+   "slug": "oxford-county",
+   "name": "Oxford County"
+  }
+ ],
+ "places": [
+  {
+   "slug": "ajax",
+   "name": "Ajax",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "bowmanville",
+   "name": "Bowmanville",
+   "region": "durham-region",
+   "parent": "clarington"
+  },
+  {
+   "slug": "brock",
+   "name": "Brock",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "brooklin",
+   "name": "Brooklin",
+   "region": "durham-region",
+   "parent": "whitby"
+  },
+  {
+   "slug": "clarington",
+   "name": "Clarington",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "courtice",
+   "name": "Courtice",
+   "region": "durham-region",
+   "parent": "clarington"
+  },
+  {
+   "slug": "oshawa",
+   "name": "Oshawa",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "pickering",
+   "name": "Pickering",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "scugog",
+   "name": "Scugog",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "uxbridge",
+   "name": "Uxbridge",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "whitby",
+   "name": "Whitby",
+   "region": "durham-region",
+   "parent": null
+  },
+  {
+   "slug": "north-york",
+   "name": "North York",
+   "region": "toronto",
+   "parent": "toronto"
+  },
+  {
+   "slug": "scarborough",
+   "name": "Scarborough",
+   "region": "toronto",
+   "parent": "toronto"
+  },
+  {
+   "slug": "toronto",
+   "name": "Toronto",
+   "region": "toronto",
+   "parent": null
+  },
+  {
+   "slug": "aurora",
+   "name": "Aurora",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "east-gwillimbury",
+   "name": "East Gwillimbury",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "georgina",
+   "name": "Georgina",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "king",
+   "name": "King",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "markham",
+   "name": "Markham",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "newmarket",
+   "name": "Newmarket",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "richmond-hill",
+   "name": "Richmond Hill",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "vaughan",
+   "name": "Vaughan",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "whitchurch-stouffville",
+   "name": "Whitchurch-Stouffville",
+   "region": "york-region",
+   "parent": null
+  },
+  {
+   "slug": "brampton",
+   "name": "Brampton",
+   "region": "peel-region",
+   "parent": null
+  },
+  {
+   "slug": "caledon",
+   "name": "Caledon",
+   "region": "peel-region",
+   "parent": null
+  },
+  {
+   "slug": "mississauga",
+   "name": "Mississauga",
+   "region": "peel-region",
+   "parent": null
+  },
+  {
+   "slug": "burlington",
+   "name": "Burlington",
+   "region": "halton-region",
+   "parent": null
+  },
+  {
+   "slug": "halton-hills",
+   "name": "Halton Hills",
+   "region": "halton-region",
+   "parent": null
+  },
+  {
+   "slug": "milton",
+   "name": "Milton",
+   "region": "halton-region",
+   "parent": null
+  },
+  {
+   "slug": "oakville",
+   "name": "Oakville",
+   "region": "halton-region",
+   "parent": null
+  },
+  {
+   "slug": "fort-erie",
+   "name": "Fort Erie",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "grimsby",
+   "name": "Grimsby",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "lincoln",
+   "name": "Lincoln",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "niagara-falls",
+   "name": "Niagara Falls",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "niagara-on-the-lake",
+   "name": "Niagara-on-the-Lake",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "pelham",
+   "name": "Pelham",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "port-colborne",
+   "name": "Port Colborne",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "st-catharines",
+   "name": "St. Catharines",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "thorold",
+   "name": "Thorold",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "wainfleet",
+   "name": "Wainfleet",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "welland",
+   "name": "Welland",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "west-lincoln",
+   "name": "West Lincoln",
+   "region": "niagara-region",
+   "parent": null
+  },
+  {
+   "slug": "cambridge",
+   "name": "Cambridge",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "kitchener",
+   "name": "Kitchener",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "north-dumfries",
+   "name": "North Dumfries",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "waterloo",
+   "name": "Waterloo",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "wellesley",
+   "name": "Wellesley",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "wilmot",
+   "name": "Wilmot",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "woolwich",
+   "name": "Woolwich",
+   "region": "waterloo-region",
+   "parent": null
+  },
+  {
+   "slug": "blandford-blenheim",
+   "name": "Blandford-Blenheim",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "east-zorra-tavistock",
+   "name": "East Zorra-Tavistock",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "ingersoll",
+   "name": "Ingersoll",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "norwich",
+   "name": "Norwich",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "south-west-oxford",
+   "name": "South-West Oxford",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "tillsonburg",
+   "name": "Tillsonburg",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "woodstock",
+   "name": "Woodstock",
+   "region": "oxford-county",
+   "parent": null
+  },
+  {
+   "slug": "zorra",
+   "name": "Zorra",
+   "region": "oxford-county",
+   "parent": null
+  }
+ ]
+}

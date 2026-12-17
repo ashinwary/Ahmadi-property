@@ -1,0 +1,832 @@
+{
+ "checked": "2026-12-08",
+ "places": {
+  "pickering": {
+   "censusArea": "pickering",
+   "population": 99186,
+   "homes": 33425,
+   "homeTypes": {
+    "detached": 19915,
+    "semi": 2510,
+    "row": 4980,
+    "duplex": 1825,
+    "lowRise": 1105,
+    "highRise": 3060
+   },
+   "settlements": [
+    "Dunbarton",
+    "Rosebank",
+    "Whitevale",
+    "Brougham",
+    "Greenwood",
+    "Claremont"
+   ],
+   "goStations": [
+    "Pickering GO"
+   ],
+   "goLines": [
+    "Lakeshore East"
+   ],
+   "goBuses": [
+    "41",
+    "52",
+    "56",
+    "90",
+    "92",
+    "94"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "ajax": {
+   "censusArea": "ajax",
+   "population": 126666,
+   "homes": 39485,
+   "homeTypes": {
+    "detached": 25560,
+    "semi": 2265,
+    "row": 6020,
+    "duplex": 1385,
+    "lowRise": 1610,
+    "highRise": 2635
+   },
+   "settlements": [
+    "Pickering Village",
+    "Pickering Beach",
+    "Riverside",
+    "Audley"
+   ],
+   "goStations": [
+    "Ajax GO"
+   ],
+   "goLines": [
+    "Lakeshore East"
+   ],
+   "goBuses": [
+    "90",
+    "92",
+    "96"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "whitby": {
+   "censusArea": "whitby",
+   "population": 138501,
+   "homes": 46460,
+   "homeTypes": {
+    "detached": 32295,
+    "semi": 1385,
+    "row": 6135,
+    "duplex": 870,
+    "lowRise": 2435,
+    "highRise": 3300
+   },
+   "settlements": [
+    "Port Whitby",
+    "West Lynde",
+    "Brooklin",
+    "Myrtle",
+    "Ashburn"
+   ],
+   "goStations": [
+    "Whitby GO"
+   ],
+   "goLines": [
+    "Lakeshore East"
+   ],
+   "goBuses": [
+    "52",
+    "56",
+    "90",
+    "92",
+    "96"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "oshawa": {
+   "censusArea": "oshawa",
+   "population": 175383,
+   "homes": 66630,
+   "homeTypes": {
+    "detached": 37000,
+    "semi": 5330,
+    "row": 6445,
+    "duplex": 3650,
+    "lowRise": 6475,
+    "highRise": 7590
+   },
+   "settlements": [
+    "Lakeview Park",
+    "Cedar Dale",
+    "Harmony",
+    "North Oshawa",
+    "Columbus",
+    "Raglan"
+   ],
+   "goStations": [
+    "Durham College Oshawa GO"
+   ],
+   "goLines": [
+    "Lakeshore East"
+   ],
+   "goBuses": [
+    "52",
+    "56",
+    "88",
+    "90",
+    "92",
+    "96"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "clarington": {
+   "censusArea": "clarington",
+   "population": 101427,
+   "homes": 35955,
+   "homeTypes": {
+    "detached": 27945,
+    "semi": 1075,
+    "row": 3125,
+    "duplex": 910,
+    "lowRise": 2290,
+    "highRise": 525
+   },
+   "settlements": [
+    "Courtice",
+    "Bowmanville",
+    "Newcastle Village",
+    "Orono",
+    "Hampton",
+    "Enniskillen",
+    "Tyrone",
+    "Newtonville"
+   ],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [
+    "88"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": [
+    "DARLINGTON  "
+   ]
+  },
+  "scugog": {
+   "censusArea": "scugog",
+   "population": 21581,
+   "homes": 8245,
+   "homeTypes": {
+    "detached": 7360,
+    "semi": 155,
+    "row": 80,
+    "duplex": 135,
+    "lowRise": 445,
+    "highRise": 50
+   },
+   "settlements": [
+    "Port Perry",
+    "Prince Albert",
+    "Blackstock",
+    "Caesarea",
+    "Greenbank",
+    "Seagrave"
+   ],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "uxbridge": {
+   "censusArea": "uxbridge",
+   "population": 21556,
+   "homes": 8010,
+   "homeTypes": {
+    "detached": 6520,
+    "semi": 125,
+    "row": 390,
+    "duplex": 145,
+    "lowRise": 675,
+    "highRise": 135
+   },
+   "settlements": [
+    "Uxbridge",
+    "Goodwood",
+    "Coppin's Corners",
+    "Sandford",
+    "Leaskdale",
+    "Zephyr",
+    "Udora"
+   ],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [
+    "70",
+    "71"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": [
+    "UXBRIDGE"
+   ]
+  },
+  "brock": {
+   "censusArea": "brock",
+   "population": 12567,
+   "homes": 4785,
+   "homeTypes": {
+    "detached": 4145,
+    "semi": 75,
+    "row": 115,
+    "duplex": 30,
+    "lowRise": 405,
+    "highRise": 0
+   },
+   "settlements": [
+    "Beaverton",
+    "Cannington",
+    "Sunderland",
+    "Gamebridge",
+    "Wilfrid"
+   ],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "vaughan": {
+   "censusArea": "vaughan",
+   "population": 323103,
+   "homes": 103915,
+   "homeTypes": {
+    "detached": 64995,
+    "semi": 7960,
+    "row": 11410,
+    "duplex": 3485,
+    "lowRise": 2265,
+    "highRise": 13750
+   },
+   "settlements": [
+    "Woodbridge",
+    "Maple",
+    "Kleinburg",
+    "Concord",
+    "Thornhill",
+    "Vellore"
+   ],
+   "goStations": [
+    "Maple GO",
+    "Rutherford GO"
+   ],
+   "goLines": [
+    "Barrie"
+   ],
+   "goBuses": [
+    "30",
+    "32",
+    "38",
+    "40",
+    "41",
+    "47",
+    "48",
+    "52",
+    "56",
+    "65",
+    "68"
+   ],
+   "subway": [
+    "Highway 407 Station",
+    "Vaughan Metropolitan Centre Station"
+   ],
+   "nearestGo": null,
+   "parks": []
+  },
+  "markham": {
+   "censusArea": "markham",
+   "population": 338503,
+   "homes": 110865,
+   "homeTypes": {
+    "detached": 62270,
+    "semi": 6985,
+    "row": 15985,
+    "duplex": 6075,
+    "lowRise": 1905,
+    "highRise": 17635
+   },
+   "settlements": [
+    "Unionville",
+    "Milliken",
+    "Buttonville",
+    "Box Grove",
+    "Cachet",
+    "Locust Hill"
+   ],
+   "goStations": [
+    "Centennial GO",
+    "Markham GO",
+    "Mount Joy GO",
+    "Unionville GO"
+   ],
+   "goLines": [
+    "Stouffville"
+   ],
+   "goBuses": [
+    "32",
+    "40",
+    "52",
+    "56",
+    "70",
+    "71"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "richmond-hill": {
+   "censusArea": "richmond-hill",
+   "population": 202022,
+   "homes": 69315,
+   "homeTypes": {
+    "detached": 39295,
+    "semi": 2665,
+    "row": 10505,
+    "duplex": 2135,
+    "lowRise": 1695,
+    "highRise": 12960
+   },
+   "settlements": [
+    "Oak Ridges",
+    "Richvale",
+    "Elgin Mills",
+    "Jefferson",
+    "Wilcox Lake"
+   ],
+   "goStations": [
+    "Bloomington GO",
+    "Gormley GO",
+    "Langstaff GO",
+    "Richmond Hill GO"
+   ],
+   "goLines": [
+    "Richmond Hill"
+   ],
+   "goBuses": [
+    "40",
+    "41",
+    "52",
+    "56",
+    "61",
+    "67"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "toronto": {
+   "censusArea": "toronto",
+   "population": 2794356,
+   "homes": 1160890,
+   "homeTypes": {
+    "detached": 270490,
+    "semi": 71955,
+    "row": 62915,
+    "duplex": 47810,
+    "lowRise": 162245,
+    "highRise": 542625
+   },
+   "settlements": [
+    "Etobicoke",
+    "East York",
+    "Scarborough",
+    "North York",
+    "Cabbagetown",
+    "High Park",
+    "Forest Hill",
+    "Deer Park"
+   ],
+   "goStations": [
+    "Agincourt GO",
+    "Bloor GO",
+    "Danforth GO",
+    "Downsview Park GO",
+    "Eglinton GO",
+    "Etobicoke North GO",
+    "Exhibition GO",
+    "Guildwood GO",
+    "Kennedy GO",
+    "Kipling GO",
+    "Long Branch GO",
+    "Milliken GO",
+    "Mimico GO",
+    "Mount Dennis GO",
+    "Old Cummer GO",
+    "Oriole GO",
+    "Rouge Hill GO",
+    "Scarborough GO",
+    "Union Station GO",
+    "Weston GO"
+   ],
+   "goLines": [
+    "Barrie",
+    "Kitchener",
+    "Lakeshore East",
+    "Lakeshore West",
+    "Milton",
+    "Richmond Hill",
+    "Stouffville"
+   ],
+   "goBuses": [
+    "16",
+    "18",
+    "19",
+    "21",
+    "27",
+    "29",
+    "31",
+    "32",
+    "33",
+    "36",
+    "40",
+    "41",
+    "61",
+    "65",
+    "67",
+    "68",
+    "71",
+    "90",
+    "92",
+    "94",
+    "96"
+   ],
+   "subway": [
+    "Bathurst Station",
+    "Bay Station",
+    "Bayview Station",
+    "Bessarion Station",
+    "Bloor Station",
+    "Broadview Station",
+    "Castle Frank Station",
+    "Cedarvale Station",
+    "Chester Station",
+    "Christie Station",
+    "College Station",
+    "Coxwell Station",
+    "Davisville Station",
+    "Don Mills Station",
+    "Donlands Station",
+    "Downsview Park Station",
+    "Dufferin Station",
+    "Dundas West Station",
+    "Dupont Station",
+    "Eglinton Station",
+    "Finch Station",
+    "Finch West Station",
+    "Glencairn Station",
+    "Greenwood Station",
+    "High Park Station",
+    "Islington Station",
+    "Jane Station",
+    "Keele Station",
+    "Kennedy Station",
+    "King Station",
+    "Kipling Station",
+    "Lansdowne Station",
+    "Lawrence Station",
+    "Lawrence West Station",
+    "Leslie Station",
+    "Main Street Station",
+    "Museum Station",
+    "North York Centre Station",
+    "Old Mill Station",
+    "Osgoode Station",
+    "Ossington Station",
+    "Pape Station",
+    "Pioneer Village Station",
+    "Queen Station",
+    "Queen's Park Station",
+    "Rosedale Station",
+    "Royal York Station",
+    "Runnymede Station",
+    "Sheppard West Station",
+    "Sheppard-Yonge Station",
+    "Sherbourne Station",
+    "Spadina Station",
+    "St Andrew Station",
+    "St Clair Station",
+    "St Clair West Station",
+    "St George Station",
+    "St Patrick Station",
+    "Summerhill Station",
+    "TMU Station",
+    "Union Station",
+    "Victoria Park Station",
+    "Warden Station",
+    "Wellesley Station",
+    "Wilson Station",
+    "Woodbine Station",
+    "Yonge Station",
+    "York Mills Station",
+    "York University",
+    "Yorkdale Station"
+   ],
+   "nearestGo": null,
+   "parks": []
+  },
+  "mississauga": {
+   "censusArea": "mississauga",
+   "population": 717961,
+   "homes": 244575,
+   "homeTypes": {
+    "detached": 90660,
+    "semi": 26855,
+    "row": 34455,
+    "duplex": 7895,
+    "lowRise": 17545,
+    "highRise": 66830
+   },
+   "settlements": [
+    "Port Credit",
+    "Streetsville",
+    "Clarkson",
+    "Cooksville",
+    "Erin Mills",
+    "Malton",
+    "Meadowvale Village"
+   ],
+   "goStations": [
+    "Clarkson GO",
+    "Cooksville GO",
+    "Dixie GO",
+    "Erindale GO",
+    "Lisgar GO",
+    "Malton GO",
+    "Meadowvale GO",
+    "Port Credit GO",
+    "Streetsville GO"
+   ],
+   "goLines": [
+    "Kitchener",
+    "Lakeshore West",
+    "Milton"
+   ],
+   "goBuses": [
+    "18",
+    "19",
+    "21",
+    "25",
+    "27",
+    "29",
+    "30",
+    "31",
+    "38",
+    "40",
+    "41",
+    "43",
+    "47",
+    "48",
+    "56",
+    "94"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "brampton": {
+   "censusArea": "brampton",
+   "population": 656480,
+   "homes": 182475,
+   "homeTypes": {
+    "detached": 96020,
+    "semi": 24750,
+    "row": 23055,
+    "duplex": 11960,
+    "lowRise": 8045,
+    "highRise": 18585
+   },
+   "settlements": [
+    "Bramalea",
+    "Mount Pleasant",
+    "Castlemore",
+    "Snelgrove",
+    "Huttonville",
+    "Churchville"
+   ],
+   "goStations": [
+    "Bramalea GO",
+    "Brampton Innovation District GO",
+    "Mount Pleasant GO"
+   ],
+   "goLines": [
+    "Kitchener"
+   ],
+   "goBuses": [
+    "30",
+    "31",
+    "32",
+    "33",
+    "36",
+    "37",
+    "38",
+    "41",
+    "43",
+    "47",
+    "48",
+    "56"
+   ],
+   "subway": [],
+   "nearestGo": null,
+   "parks": []
+  },
+  "scarborough": {
+   "censusArea": "toronto",
+   "population": 2794356,
+   "homes": 1160890,
+   "homeTypes": {
+    "detached": 270490,
+    "semi": 71955,
+    "row": 62915,
+    "duplex": 47810,
+    "lowRise": 162245,
+    "highRise": 542625
+   },
+   "settlements": [
+    "Agincourt",
+    "Bendale",
+    "Birch Cliff",
+    "Cliffcrest",
+    "Highland Creek",
+    "West Hill",
+    "Malvern"
+   ],
+   "goStations": [
+    "Agincourt GO",
+    "Eglinton GO",
+    "Guildwood GO",
+    "Kennedy GO",
+    "Milliken GO",
+    "Rouge Hill GO",
+    "Scarborough GO"
+   ],
+   "goLines": [
+    "Lakeshore East",
+    "Stouffville"
+   ],
+   "goBuses": [
+    "41",
+    "92",
+    "94",
+    "96"
+   ],
+   "subway": [
+    "Kennedy Station",
+    "Victoria Park Station",
+    "Warden Station"
+   ],
+   "nearestGo": null,
+   "parks": []
+  },
+  "north-york": {
+   "censusArea": "toronto",
+   "population": 2794356,
+   "homes": 1160890,
+   "homeTypes": {
+    "detached": 270490,
+    "semi": 71955,
+    "row": 62915,
+    "duplex": 47810,
+    "lowRise": 162245,
+    "highRise": 542625
+   },
+   "settlements": [
+    "Don Mills",
+    "Willowdale",
+    "Downsview",
+    "Bayview Village",
+    "Henry Farm",
+    "Lansing"
+   ],
+   "goStations": [
+    "Downsview Park GO",
+    "Old Cummer GO",
+    "Oriole GO"
+   ],
+   "goLines": [
+    "Barrie",
+    "Richmond Hill"
+   ],
+   "goBuses": [
+    "19",
+    "27",
+    "32",
+    "33",
+    "36",
+    "41",
+    "67",
+    "92",
+    "94",
+    "96"
+   ],
+   "subway": [
+    "Bayview Station",
+    "Bessarion Station",
+    "Don Mills Station",
+    "Downsview Park Station",
+    "Finch Station",
+    "Finch West Station",
+    "Glencairn Station",
+    "Lawrence West Station",
+    "Leslie Station",
+    "North York Centre Station",
+    "Pioneer Village Station",
+    "Sheppard West Station",
+    "Sheppard-Yonge Station",
+    "Wilson Station",
+    "York Mills Station",
+    "York University",
+    "Yorkdale Station"
+   ],
+   "nearestGo": null,
+   "parks": []
+  },
+  "bowmanville": {
+   "censusArea": "clarington",
+   "population": 101427,
+   "homes": 35955,
+   "homeTypes": {
+    "detached": 27945,
+    "semi": 1075,
+    "row": 3125,
+    "duplex": 910,
+    "lowRise": 2290,
+    "highRise": 525
+   },
+   "settlements": [],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [],
+   "subway": [],
+   "nearestGo": {
+    "name": "Durham College Oshawa GO",
+    "km": 16
+   },
+   "parks": []
+  },
+  "courtice": {
+   "censusArea": "clarington",
+   "population": 101427,
+   "homes": 35955,
+   "homeTypes": {
+    "detached": 27945,
+    "semi": 1075,
+    "row": 3125,
+    "duplex": 910,
+    "lowRise": 2290,
+    "highRise": 525
+   },
+   "settlements": [],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [],
+   "subway": [],
+   "nearestGo": {
+    "name": "Durham College Oshawa GO",
+    "km": 10
+   },
+   "parks": []
+  },
+  "brooklin": {
+   "censusArea": "whitby",
+   "population": 138501,
+   "homes": 46460,
+   "homeTypes": {
+    "detached": 32295,
+    "semi": 1385,
+    "row": 6135,
+    "duplex": 870,
+    "lowRise": 2435,
+    "highRise": 3300
+   },
+   "settlements": [],
+   "goStations": [],
+   "goLines": [],
+   "goBuses": [],
+   "subway": [],
+   "nearestGo": {
+    "name": "Whitby GO",
+    "km": 11
+   },
+   "parks": []
+  }
+ }
+}

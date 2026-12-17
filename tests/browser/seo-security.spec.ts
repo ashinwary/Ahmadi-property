@@ -89,12 +89,12 @@ test("structured data: none for demonstration homes; valid breadcrumbs on commun
 });
 
 for (const [path, heading] of [["/privacy", "Privacy policy"], ["/terms", "Terms of use"], ["/accessibility", "Accessibility"]] as const) {
-  test(`${path} is written, marked as a draft for review, linked from every page and accessible`, async ({ page }) => {
+  test(`${path} is written, reviewed (no draft notice), linked from every page and accessible`, async ({ page }) => {
     await page.goto("/");
     await page.getByRole("contentinfo").getByRole("link", { name: heading.split(" ")[0]! }).click();
     await expect(page).toHaveURL(path);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
-    await expect(page.getByRole("status").filter({ hasText: "Draft for review" })).toBeVisible();
+    await expect(page.getByText("Draft for review")).toHaveCount(0);
     await expect(page.getByText("not built yet")).toHaveCount(0);
     expect((await new AxeBuilder({ page }).withTags(tags).analyze()).violations.map((v) => v.id)).toEqual([]);
   });

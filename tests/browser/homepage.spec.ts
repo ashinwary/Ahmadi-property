@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { identity } from "../../src/config/identity";
+import { socialLinks } from "../../src/config/navigation";
 import { expect, test, type Page } from "@playwright/test";
 
 const tags = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"];
@@ -38,7 +39,8 @@ test("every link on the homepage opens a page", async ({ page, request }) => {
     expect(internal, area).toContain(`/communities/${area}`); // every area is one click from the home page
   }
   // Phone, email and WhatsApp links are checked by the honesty test; nothing else may leave the site.
-  expect(links.filter((href) => !/^(\/|#|tel:|mailto:|https:\/\/wa\.me\/14164710680$)/.test(href))).toEqual([]);
+  const social = socialLinks.map(({ href }) => href);
+  expect(links.filter((href) => !/^(\/|#|tel:|mailto:|https:\/\/wa\.me\/14164710680$)/.test(href) && !social.includes(href))).toEqual([]);
   for (const href of internal) expect((await request.get(href)).status(), href).toBe(200);
 });
 
@@ -130,6 +132,14 @@ test("honesty rules: demonstration labels, no invented chat, only the real phone
   const whatsapp = page.locator('a[href^="https://wa.me/"]');
   expect([...new Set(await whatsapp.evaluateAll((all) => all.map((a) => a.getAttribute("href"))))]).toEqual(["https://wa.me/14164710680"]);
   for (const link of await whatsapp.all()) {
+    await expect(link).toHaveAttribute("target", "_blank");
+    await expect(link).toHaveAttribute("rel", "noopener noreferrer");
+  }
+  // The owner's YouTube and TikTok pages, in the footer, in a new tab.
+  const footer = page.getByRole("contentinfo");
+  for (const { href, label } of socialLinks) {
+    const link = footer.getByRole("link", { name: label, exact: true });
+    await expect(link).toHaveAttribute("href", href);
     await expect(link).toHaveAttribute("target", "_blank");
     await expect(link).toHaveAttribute("rel", "noopener noreferrer");
   }

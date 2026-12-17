@@ -4,7 +4,7 @@ import { ContactDetails } from "./contact-details";
 import { IdentityMark } from "./identity-mark";
 import { mapCredit } from "./region-map";
 import { identity } from "@/config/identity";
-import { mainNavigation, policyNavigation } from "@/config/navigation";
+import { mainNavigation, policyNavigation, socialLinks } from "@/config/navigation";
 import { regions } from "@/data/places";
 
 const link = "inline-flex min-h-9 items-center hover:underline hover:underline-offset-4";
@@ -23,6 +23,10 @@ export function SiteFooter() {
             <IdentityMark tone="navy" />
             <p className="mt-5">{identity.agentName}<br />{identity.agentTitle}</p>
             <div className="mt-3"><ContactDetails /></div>
+            {/* Social pages open in a new tab, like WhatsApp, so the visitor keeps their place here. */}
+            <ul className="mt-3 flex flex-wrap gap-x-6" aria-label="Follow us">
+              {socialLinks.map(({ href, label }) => <li key={href}><a className={link} href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>)}
+            </ul>
           </div>
           <Column title="Explore">
             <ul className="columns-2 gap-6 sm:columns-1">{mainNavigation.map(({ href, label }) => <li key={href}><Link className={link} href={href}>{label}</Link></li>)}<li><SavedLink className={link} /></li></ul>

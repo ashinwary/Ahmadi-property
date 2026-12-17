@@ -40,7 +40,7 @@ describe("the launch check", () => {
     expect(problems.filter((problem) => problem.endsWith("is still a placeholder"))).toEqual([]); // all supplied on 2026-12-09
     expect(problems.filter((problem) => problem.startsWith("identity.address"))).toEqual([]); // full address supplied
     expect(problems.some((problem) => problem.includes("not been recorded as reviewed"))).toBe(true);
-    expect(problems).toContain("the agent's portrait is a low-resolution stand-in; supply the original photograph (src/config/photos.ts)");
+    expect(problems.some((problem) => problem.startsWith("the agent's portrait"))).toBe(false); // accepted by the owner on 2026-12-17
     expect(problems.some((problem) => problem.startsWith("the home page photograph"))).toBe(false); // the drawing is permanent
     expect(problems).toContain("SITE_URL must be the site's https address");
   });

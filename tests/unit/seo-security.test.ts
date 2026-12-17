@@ -35,11 +35,11 @@ describe("browser protections", () => {
 });
 
 describe("the launch check", () => {
-  test("lists what is missing: the unreviewed policies, photographs and the https address", () => {
+  test("lists what is missing: the https address, and no longer the policies or photographs", () => {
     const problems = launchProblems({});
     expect(problems.filter((problem) => problem.endsWith("is still a placeholder"))).toEqual([]); // all supplied on 2026-12-09
     expect(problems.filter((problem) => problem.startsWith("identity.address"))).toEqual([]); // full address supplied
-    expect(problems.some((problem) => problem.includes("not been recorded as reviewed"))).toBe(true);
+    expect(problems.some((problem) => problem.includes("not been recorded as reviewed"))).toBe(false); // owner's review, 2026-12-16
     expect(problems.some((problem) => problem.startsWith("the agent's portrait"))).toBe(false); // accepted by the owner on 2026-12-17
     expect(problems.some((problem) => problem.startsWith("the home page photograph"))).toBe(false); // the drawing is permanent
     expect(problems).toContain("SITE_URL must be the site's https address");

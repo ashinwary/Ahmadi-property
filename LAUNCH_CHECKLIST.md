@@ -6,10 +6,7 @@ Never paste a key or password into a chat, an email or this file. Keys go only i
 
 ## 1. Legal pages reviewed
 
-The privacy policy (`/privacy`), terms (`/terms`) and accessibility statement (`/accessibility`) are drafts.
-
-- [ ] The brokerage (Right At Home Realty Inc.), and a lawyer where needed, reads all three pages and approves them or asks for changes.
-- [ ] After that approval, fill in `src/config/policies.ts`: `reviewed: true`, who approved (`reviewedBy`) and the date (`date`, as `YYYY-MM-DD`). Only do this after a real review.
+Done. Shino, the site owner, reviewed the privacy policy, terms and accessibility statement on 2026-12-16 and it is recorded in `src/config/policies.ts`. A lawyer or the brokerage has not reviewed them. If either does later, update `reviewedBy` and `date` there.
 
 ## 2. Agent photo
 

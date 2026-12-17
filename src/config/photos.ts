@@ -34,5 +34,6 @@ export const agentPortrait: Photo | null = {
   alt: "Abdul Qadeer Ahmadi in a grey suit jacket, with mountains and a lake behind him",
   source: "Supplied by the agent on 2026-12-09: cropped from a screenshot of his own advertisement, with its text and icons cut away.",
   focus: "50% 20%",
-  temporary: true, // 456 x 570 pixels, soft on large and high-density screens; replace with the original photograph
+  // 456 x 570 pixels, soft on large and high-density screens. No larger original exists; the owner accepted this
+  // photograph for launch on 2026-12-17. Replace it if a full-size original becomes available.
 } as Photo | null;

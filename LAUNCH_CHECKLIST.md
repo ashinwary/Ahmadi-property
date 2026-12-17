@@ -13,8 +13,7 @@ The privacy policy (`/privacy`), terms (`/terms`) and accessibility statement (`
 
 ## 2. Agent photo
 
-- [ ] Get the original, full-size professional photo of Abdul Qadeer Ahmadi, and his OK to publish it.
-- [ ] Replace `src/assets/photos/agent-portrait.jpg` with it, update the description in `src/config/photos.ts`, and remove `temporary: true`.
+Done. No full-size original exists, so the owner accepted the current portrait for launch on 2026-12-17. If a larger, professional photo turns up later, replace `src/assets/photos/agent-portrait.jpg` and update its description in `src/config/photos.ts`.
 
 ## 3. Database (Supabase)
 

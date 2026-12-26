@@ -20,4 +20,5 @@ export const socialLinks = [
   { href: "https://www.youtube.com/channel/UC7SVUy-YzfHGcwTFOvTbbXA", label: "YouTube" },
   { href: "https://www.tiktok.com/@a.salam.shinwary", label: "TikTok" },
   { href: "https://www.facebook.com/share/1DST5phSiS/", label: "Facebook" },
+  { href: "https://www.instagram.com/shinwaryward1", label: "Instagram" },
 ];

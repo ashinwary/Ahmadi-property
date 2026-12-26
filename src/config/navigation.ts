@@ -15,8 +15,9 @@ export const policyNavigation = [
 ];
 
 
-/** The owner's social media pages (owner, 2026-12-16). One YouTube channel and one TikTok account for all their businesses. */
+/** The owner's social media pages (owner, 2026-12-16; Facebook 2026-12-26), shared by all their businesses. */
 export const socialLinks = [
   { href: "https://www.youtube.com/channel/UC7SVUy-YzfHGcwTFOvTbbXA", label: "YouTube" },
   { href: "https://www.tiktok.com/@a.salam.shinwary", label: "TikTok" },
+  { href: "https://www.facebook.com/share/1DST5phSiS/", label: "Facebook" },
 ];
